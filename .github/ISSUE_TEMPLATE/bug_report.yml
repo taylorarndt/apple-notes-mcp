@@ -1,0 +1,69 @@
+name: Bug report
+description: Report something that is broken or unreliable.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting this. Apple Notes automation has a few macOS-specific edges, so concrete details help a lot.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the failure and what you expected instead.
+      placeholder: I asked the MCP to move a note from iCloud to my work account, but...
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the MCP tool name and arguments if possible.
+      placeholder: |
+        1. Call notes_search with...
+        2. Call notes_move with...
+        3. See error...
+    validations:
+      required: true
+  - type: input
+    id: macos-version
+    attributes:
+      label: macOS version
+      placeholder: macOS 15.4
+    validations:
+      required: true
+  - type: input
+    id: node-version
+    attributes:
+      label: Node.js version
+      placeholder: "22.15.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: client
+    attributes:
+      label: MCP client
+      options:
+        - Codex
+        - Claude Desktop
+        - Claude Code
+        - Cursor
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or error output
+      render: shell
+  - type: checkboxes
+    id: permissions
+    attributes:
+      label: Permissions check
+      options:
+        - label: I checked that the MCP host has macOS Automation permission to control Notes.
+          required: true
+        - label: I can reproduce this with the latest version from `main`.
+          required: false

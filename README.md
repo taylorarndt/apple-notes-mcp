@@ -1,5 +1,12 @@
 # Apple Notes MCP
 
+[![CI](https://github.com/taylorarndt/apple-notes-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/taylorarndt/apple-notes-mcp/actions/workflows/ci.yml)
+[![MIT License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![MCP](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-blue)](https://modelcontextprotocol.io/)
+[![macOS](https://img.shields.io/badge/platform-macOS-lightgrey)](#requirements)
+[![Apple Notes](https://img.shields.io/badge/Apple%20Notes-local%20automation-black)](#macos-permissions)
+[![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen)](package.json)
+
 I made this because I wanted Apple Notes to feel useful inside modern AI tools.
 
 I use Apple Notes for real things: business meetings, planning, random ideas, credentials I should probably organize better, notes spread across different accounts, and all the half-remembered stuff where I later ask, "What was that thing I talked about in that meeting?"
@@ -7,6 +14,17 @@ I use Apple Notes for real things: business meetings, planning, random ideas, cr
 There are already a lot of Apple Notes MCP servers. Some of them probably work fine. But the ones I tried did not feel like they were built for how I actually want to use AI: query my notes naturally, retrieve the right context, organize notes, create new notes, and move notes between accounts without making the AI fight the tool.
 
 So this is my version of an Apple Notes MCP: simple, local, practical, and designed for AI clients like Codex, Claude, Cursor, and anything else that speaks MCP.
+
+## Quick Links
+
+- [Install](#install)
+- [Codex setup](#codex)
+- [Claude Desktop setup](#claude-desktop)
+- [Claude Code setup](#claude-code)
+- [Cursor setup](#cursor)
+- [macOS permissions](#macos-permissions)
+- [Tool reference](#tools)
+- [Reliability notes](#reliability-notes)
 
 ## What This Does
 

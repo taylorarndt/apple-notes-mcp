@@ -17,7 +17,31 @@
     "model-context-protocol",
     "apple-notes",
     "notes",
-    "macos"
+    "macos",
+    "ai",
+    "claude",
+    "codex",
+    "cursor",
+    "applescript",
+    "automation",
+    "knowledge-base"
+  ],
+  "homepage": "https://github.com/taylorarndt/apple-notes-mcp#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/taylorarndt/apple-notes-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/taylorarndt/apple-notes-mcp/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "package.json"
   ],
   "license": "MIT",
   "dependencies": {

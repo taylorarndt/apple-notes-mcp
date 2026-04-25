@@ -1,0 +1,39 @@
+name: Feature request
+description: Suggest a new capability or workflow.
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What workflow are you trying to unlock?
+      description: Explain the real notes workflow, not just the API shape.
+      placeholder: I want to ask my AI assistant to summarize all notes from a project folder...
+    validations:
+      required: true
+  - type: textarea
+    id: proposed
+    attributes:
+      label: What would good support look like?
+      placeholder: A new tool that...
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      placeholder: I tried...
+  - type: dropdown
+    id: impact
+    attributes:
+      label: Who benefits?
+      options:
+        - AI note querying
+        - Note organization
+        - Cross-account workflows
+        - Safety/reliability
+        - Documentation/setup
+        - Other
+    validations:
+      required: true

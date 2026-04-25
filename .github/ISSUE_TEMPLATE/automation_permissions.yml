@@ -1,0 +1,55 @@
+name: macOS Automation help
+description: Get help with Notes permission or AppleScript access issues.
+title: "[Permissions]: "
+labels:
+  - macos
+  - permissions
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Most setup problems come from macOS Automation permissions. The app that launches the MCP server must be allowed to control Notes.
+  - type: dropdown
+    id: launcher
+    attributes:
+      label: What launches the MCP server?
+      options:
+        - Codex
+        - Claude Desktop
+        - Claude Code
+        - Cursor
+        - Terminal
+        - iTerm
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: macos-version
+    attributes:
+      label: macOS version
+      placeholder: macOS 15.4
+    validations:
+      required: true
+  - type: textarea
+    id: status-output
+    attributes:
+      label: `notes_status` output or error
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: osascript-output
+    attributes:
+      label: Direct AppleScript check
+      description: Run the command below and paste the output.
+      value: |
+        osascript -e 'tell application id "com.apple.Notes" to get name of every account'
+      render: shell
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: I opened System Settings -> Privacy & Security -> Automation.
+        - label: I allowed the launching app to control Notes.
+        - label: I restarted the MCP client after changing permissions.

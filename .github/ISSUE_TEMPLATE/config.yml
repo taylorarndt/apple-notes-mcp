@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Project README
+    url: https://github.com/taylorarndt/apple-notes-mcp#readme
+    about: Start here for installation, client setup, and tool reference.
